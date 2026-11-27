@@ -36,6 +36,8 @@
     on applying machine learning to detect and mitigate Internet-based attacks. Our work has
     resulted in foundational systems for spam filtering, botnet detection, and IoT security,
     as well as frameworks for analyzing privacy through the lens of contextual integrity.
+    More recently, we have been studying the privacy risks of generative AI, from large
+    language models to synthetic network traffic.
     </p>
 
     <!-- Spam and Abuse Detection -->
@@ -90,7 +92,17 @@
         We have developed <b><a href="https://content.sciendo.com/view/journals/popets/2019/3/article-p128.xml">traffic shaping techniques</a></b> to protect smart home privacy from
         network observers, hiding device activity patterns that could reveal sensitive information
         about occupants' behavior. Our early work showed that <a href="http://datworkshop.org/papers/dat16-final37.pdf">a smart home is no castle</a>,
-        with encrypted IoT traffic revealing private activities.
+        with encrypted IoT traffic revealing private activities. More recently,
+        <b><a href="https://doi.org/10.14722/ndss.2026.241083">WiFinger</a></b> showed that fine-grained IoT device events
+        can be fingerprinted even from noisy, lossy Wi-Fi traffic.
+        </p>
+        <p>
+        We also develop defenses for connected devices. Our work on
+        <a href="https://doi.org/10.14778/3773731.3773740">algorithmic data minimization</a> gives a technical interpretation
+        of data minimization for machine learning over IoT sensor streams, and
+        <b><a href="https://doi.org/10.1145/3831660">AID</a></b> explores on-device evidence gathering for
+        intimate partner infiltration on smartphones. We have also studied
+        <a href="https://doi.org/10.1145/3757696">user privacy concerns of shared smart TVs</a>.
         </p>
       </div>
       <div class="col-lg-4 text-center">
@@ -116,9 +128,47 @@
         and studied <a href="https://dl.acm.org/doi/10.1145/3274469">user perceptions of smart home IoT privacy</a>.
         </p>
         <p>
-        Recently, we have studied <b>dark patterns in privacy opt-out processes</b>, examining
+        We have also studied <b><a href="https://doi.org/10.1145/3706598.3714138">dark patterns in privacy opt-out processes</a></b>, examining
         how companies make it difficult for users to exercise their rights under privacy laws
         like the California Consumer Privacy Act (CCPA).
+        </p>
+      </div>
+    </div>
+
+    <!-- Privacy of Generative AI and Synthetic Data -->
+    <h4 class="mt-4 mb-3">Privacy of Generative AI and Synthetic Data</h4>
+    <div class="row">
+      <div class="col-lg-12">
+        <p>
+        Generative models are increasingly used to produce synthetic network traffic as a
+        substitute for sharing real traces, but synthetic traffic is not inherently
+        privacy-preserving. We have studied the
+        privacy and quality tradeoffs in synthetic network data
+        (<a href="https://github.com/noise-lab/networking-mia-pets">code</a>),
+        and developed <a href="https://doi.org/10.1145/3777912.3839833">privacy metrics for high-fidelity synthetic network traffic</a>
+        that combine membership inference and data extraction attacks with network-specific
+        identifiers and attributes.
+        </p>
+        <p>
+        Large language models can infer personal attributes from seemingly innocuous text.
+        Our study <a href="https://doi.org/10.1145/3772318.3791762">Beyond PII</a> examines how users
+        attempt to estimate and mitigate these implicit inferences, finding that users
+        struggle to anticipate what an LLM can infer about them.
+        </p>
+      </div>
+    </div>
+
+    <!-- Vulnerability Discovery and Intrusion Detection -->
+    <h4 class="mt-4 mb-3">Vulnerability Discovery and Intrusion Detection</h4>
+    <div class="row">
+      <div class="col-lg-12">
+        <p>
+        <b><a href="https://github.com/mukeran/HDHunter">HDHunter</a></b> uses gray-box testing to
+        <a href="https://www.usenix.org/conference/usenixsecurity25/presentation/mu">identify HTTP desync vulnerabilities</a>
+        in HTTP implementations. Our work on
+        <a href="https://arxiv.org/pdf/2503.03022v3">generative active adaptation</a> combines active learning
+        with deep generative models to keep network intrusion detection systems accurate in the
+        face of concept drift and imbalanced data, while reducing labeling effort.
         </p>
       </div>
     </div>
@@ -156,13 +206,31 @@
         <p><b>Privacy</b></p>
         <ul>
           <li>
-            Dark Patterns in the Opt-Out Process and Compliance with the California Consumer Privacy Act (CCPA)<br />
+            <a href="https://doi.org/10.1145/3777912.3839833">Quantifying the Privacy Implications of High-Fidelity Synthetic Network Traffic</a><br />
+            Van Tran, Shinan Liu, Tian Li, Nick Feamster.<br />
+            <em>ACM Internet Measurement Conference (IMC).</em> 2026.
+          </li>
+          <p />
+          <li>
+            Understanding Privacy and Quality Tradeoffs in Synthetic Network Data<br />
+            Andrew Chu, Kyle MacMillan, Paul Schmitt, Nick Feamster.<br />
+            <em>Symposium on Privacy Enhancing Technologies (PETS).</em> 2026.
+          </li>
+          <p />
+          <li>
+            <a href="https://doi.org/10.1145/3772318.3791762">Beyond PII: How Users Attempt to Estimate and Mitigate Implicit LLM Inference</a><br />
+            Synthia Wang, Sai Teja Peddinti, Nina Taft, Nick Feamster.<br />
+            <em>ACM CHI Conference on Human Factors in Computing Systems.</em> 2026.
+          </li>
+          <p />
+          <li>
+            <a href="https://doi.org/10.1145/3706598.3714138">Dark Patterns in the Opt-Out Process and Compliance with the California Consumer Privacy Act (CCPA)</a><br />
             Van Hong Tran, Aarushi Mehrotra, Ranya Sharma, Marshini Chetty, Nick Feamster, Jens Frankenreiter, Lior Strahilevitz.<br />
             <em>ACM CHI Conference on Human Factors in Computing Systems.</em> 2025.
           </li>
           <p />
           <li>
-            Understanding User Privacy Concerns of Shared Smart TVs<br />
+            <a href="https://doi.org/10.1145/3757696">Understanding User Privacy Concerns of Shared Smart TVs</a><br />
             Synthia Wang, Nick Feamster, Marshini Chetty.<br />
             <em>ACM Conference on Computer-Supported Cooperative Work (CSCW).</em> 2025.
           </li>
@@ -224,6 +292,24 @@
         <p><b>IoT Security</b></p>
         <ul>
           <li>
+            <a href="https://doi.org/10.1145/3831660">Towards On-Device Evidence Gathering for Intimate Partner Infiltration: A Feasibility Study for Joint Identity&ndash;Action Detection</a><br />
+            Weisi Yang, Shinan Liu, Feng Xiao, Nick Feamster, Stephen Xia.<br />
+            <em>Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT/UbiComp).</em> 2026.
+          </li>
+          <p />
+          <li>
+            <a href="https://doi.org/10.14778/3773731.3773740">Algorithmic Data Minimization for Machine Learning over Internet-of-Things Data Streams</a><br />
+            Ted Shaowang, Shinan Liu, Jonatas Marques, Nick Feamster, Sanjay Krishnan.<br />
+            <em>Proceedings of the VLDB Endowment (VLDB).</em> 2026.
+          </li>
+          <p />
+          <li>
+            <a href="https://doi.org/10.14722/ndss.2026.241083">WiFinger: Fingerprinting Noisy IoT Event Traffic Using Packet-Level Sequence Matching</a><br />
+            Ronghua Li, Shinan Liu, Haibo Hu, Qingqing Ye, Nick Feamster.<br />
+            <em>Network and Distributed System Security Symposium (NDSS).</em> 2026.
+          </li>
+          <p />
+          <li>
             <a href="https://ieeexplore.ieee.org/document/10628044">Can Allowlists Capture the Variability of Home IoT Device Network Behavior?</a><br />
             Weijia He, Kevin Bryson, Ricardo Calderon, Vijay Prakash, Nick Feamster, Danny Yuxing Huang, Blase Ur.<br />
             <em>IEEE European Symposium on Security and Privacy (EuroS&P).</em> 2024.
@@ -263,6 +349,20 @@
             <a href="http://datworkshop.org/papers/dat16-final37.pdf">A Smart Home is No Castle: Privacy Vulnerabilities of Encrypted IoT Traffic</a><br />
             Noah Apthorpe, Dillon Reisman, Nick Feamster.<br />
             <em>Workshop on Data and Algorithmic Transparency (DAT).</em> 2016.
+          </li>
+        </ul>
+        <p><b>Vulnerability Discovery and Intrusion Detection</b></p>
+        <ul>
+          <li>
+            <a href="https://arxiv.org/pdf/2503.03022v3">Generative Active Adaptation for Drifting and Imbalanced Network Intrusion Detection</a><br />
+            Ragini Gupta, Shinan Liu, Xinchen Zhang, Ruixiao Zhang, Hadjer Benkraouda, Xinyue Hu, Phuong Cao, Nick Feamster, Klara Nahrstedt.<br />
+            <em>ACM International Conference on emerging Networking EXperiments and Technologies (CoNEXT).</em> 2026.
+          </li>
+          <p />
+          <li>
+            <a href="https://www.usenix.org/conference/usenixsecurity25/presentation/mu">The Silent Danger in HTTP: Identifying HTTP Desync Vulnerabilities with Gray-box Testing</a><br />
+            Keran Mu, Jianjun Chen, Jianwei Zhuge, Qi Li, Haixin Duan, Nick Feamster.<br />
+            <em>USENIX Security Symposium.</em> 2025.
           </li>
         </ul>
         <p><b>Spam and Abuse Detection</b></p>

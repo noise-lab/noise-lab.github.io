@@ -40,6 +40,7 @@
     <p>
     We are currently exploring several avenues and have cases released
     software packages with the associated ongoing research:
+    </p>
     <ul>
         <li><a href="https://nprint.github.io/nprint/">nPrint</a> represents packets as standard bitmaps for use in a wide
             range of classification problems (device identification,
@@ -48,7 +49,15 @@
         <li><a href="https://pypi.org/project/netml/">NetML</a> produces standard representations of packet captures as
             multi-dimensional timeseries data with a focus on unsupervised
             learning problems (e.g., outlier detection).
-    </p>
+        </li>
+        <li><a href="https://github.com/nprint/pcapml">pcapML</a> encodes
+            metadata directly into raw traffic captures to make network
+            traffic datasets reproducible.
+        </li>
+        <li><a href="https://github.com/noise-lab/NetDiffusion">NetDiffusion</a>
+            and <a href="https://github.com/noise-lab/netssm">NetSSM</a>
+            generate synthetic network traffic at packet-level granularity.
+        </li>
     </ul>
 
     <h4 class="mt-4 mb-3">nPrint</h4>
@@ -121,15 +130,55 @@
     </div>
     <!-- /.row -->
 
+    <h4 class="mt-4 mb-3">Synthetic Network Traffic Generation</h4>
+    <div class="row">
+        <div class="col-lg-12">
+        <p>
+        Access to raw network traffic data is essential for many networking
+        tasks, but this data is scarce due to high collection costs and
+        governance rules. <a
+            href="https://doi.org/10.1145/3639037">NetDiffusion</a> uses
+        protocol-constrained diffusion models to generate synthetic traffic
+        for network data augmentation. <a
+            href="https://doi.org/10.1145/3786289">NetSSM</a> generates raw
+        network traffic at packet-level granularity using state space models,
+        capturing interactions between multiple, interleaved flows and
+        producing substantially longer traces than existing transformer-based
+        raw packet generators. We also study the <a
+            href="security-privacy.html">privacy implications</a> of sharing
+        synthetic network traffic.
+        </p>
+      </div>
+    </div>
+    <!-- /.row -->
+
     <!-- Pub Content -->
     <h4 class="mt-4 mb-3">Selected Publications </h4>
     <div class="row">
       <div class="col-lg-12">
         <ul>
           <li>
-              nPrint: A Standard Data Representation for Network Traffic Analysis. <br />
-              Holland, Jordan, Paul Schmitt, Nick Feamster, and Prateek Mittal.<br /> 
-              arXiv preprint arXiv:2008.02695 (2020).
+              pcapML: Making Network Traffic Datasets Reproducible. <br />
+              Jordan Holland, Jess Alencaster, Nick Feamster, and Paul Schmitt.<br />
+              Applied Networking Research Workshop (ANRW). 2026.
+          </li>
+
+          <li>
+              <a href="https://doi.org/10.1145/3786289">NetSSM: Multi-Flow and State-Aware Network Trace Generation using State-Space Models.</a> <br />
+              Andrew Chu, Xi Jiang, Shinan Liu, Arjun Nitin Bhagoji, Francesco Bronzino, Paul Schmitt, and Nick Feamster.<br />
+              ACM International Conference on emerging Networking EXperiments and Technologies (CoNEXT). 2025.
+          </li>
+
+          <li>
+              <a href="https://doi.org/10.1145/3639037">NetDiffusion: Network Data Augmentation Through Protocol-Constrained Traffic Generation.</a> <br />
+              Xi Jiang, Shinan Liu, Aaron Gember-Jacobson, Arjun Nitin Bhagoji, Paul Schmitt, Francesco Bronzino, and Nick Feamster.<br />
+              ACM SIGMETRICS. 2024.
+          </li>
+
+          <li>
+              <a href="https://doi.org/10.1145/3460120.3484758">New Directions in Automated Traffic Analysis (nPrint).</a> <br />
+              Jordan Holland, Paul Schmitt, Nick Feamster, and Prateek Mittal.<br />
+              ACM Conference on Computer and Communications Security (CCS). 2021.
           </li>
 
           <li>
@@ -148,7 +197,13 @@
     <div class="row">
     <div class="col-lg-2 col-sm-4 mb-4">
       </div>
-      <div class="col-lg-2 col-sm-4 mb-4">
+      <div class="col-lg-2 col-sm-4 mb-4 text-center">
+          <a href="https://github.com/noise-lab/netssm"><img class="rounded mb-4" height=80 src="./images/github.png"></a><br/>
+          <a href="https://github.com/noise-lab/netssm">NetSSM</a>
+      </div>
+      <div class="col-lg-2 col-sm-4 mb-4 text-center">
+          <a href="https://github.com/noise-lab/NetDiffusion"><img class="rounded mb-4" height=80 src="./images/github.png"></a><br/>
+          <a href="https://github.com/noise-lab/NetDiffusion">NetDiffusion</a>
       </div>
       <div class="col-lg-2 col-sm-4 mb-4 text-center">
           <a href="https://nprint.github.io/nprint/"><img class="img-fluid rounded mb-4" src="./images/github.png"></a><br />
@@ -158,8 +213,6 @@
           <a href="https://pypi.org/project/netml/"><img class="rounded mb-4"
               height=80 src="./images/python.png"></a><br/>
           <a href="https://pypi.org/project/netml/">NetML</a>
-      </div>
-      <div class="col-lg-2 col-sm-4 mb-4">
       </div>
       <div class="col-lg-2 col-sm-4 mb-4">
       </div>

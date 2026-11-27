@@ -46,6 +46,16 @@
     speed and application performance.
     </p>
 
+    <p>
+    Our recent work focuses on latency and on the spatial distribution of
+    Internet performance: how access network performance varies across
+    neighborhoods, cities, and regions; how to measure it with fewer vantage
+    points; and how emerging low-latency technologies such as L4S perform in
+    real residential deployments. Much of this work is conducted with the <a
+        href="https://internet-innovation.github.io/">Internet Innovation
+        Initiative</a>.
+    </p>
+
     <h4 class="mt-4 mb-3"> Application Performance Inference</h4>
     <div class="row">
         <div class="col-lg-6">
@@ -121,12 +131,91 @@
     </div>
     <!-- /.row -->
 
+    <h4 class="mt-4 mb-3"> Latency and Spatial Variation in Internet Performance</h4>
+    <div class="row">
+        <div class="col-lg-12">
+        <p>
+            Policymakers often rely on crowdsourced measurements, aggregated
+            over census tracts or neighborhoods, to decide where to invest in
+            Internet infrastructure. Our work on <a
+                href="https://doi.org/10.1145/3726854.3727275">regionalizing
+                crowdsourced latency measurements</a> (<a
+                href="https://github.com/noise-lab/scribe">SCRIBE</a>)
+            applies spatial interpolation and clustering to construct
+            boundaries that are more stable than predefined administrative
+            units. A <a href="https://doi.org/10.1145/3777912.3809140">multilevel
+                analysis of Ookla Speedtest data</a> shows that latency and
+            jitter vary far more within neighborhoods than between them.
+        </p>
+        <p>
+            Using high-frequency measurements from residential probes
+            deployed across Chicago, <a
+                href="https://github.com/noise-lab/prism">PRISM</a> detects
+            latency anomalies that are shared across households and <a
+                href="https://doi.org/10.1145/3808666">selects a small set of
+                representative probes</a>, covering 95% of aggregate anomaly
+            impact with fewer than half of the deployed probes. We have also
+            conducted a <a
+                href="https://doi.org/10.1007/978-3-032-18268-5_8">field study
+                of L4S</a> in residential broadband networks, studied how <a
+                href="https://doi.org/10.1145/3801489.3806890">IP version
+                affects household speed test results</a>, and measured the <a
+                href="https://doi.org/10.1145/3646547.3689007">prevalence of
+                WiFi bottlenecks</a> in home access networks.
+        </p>
+      </div>
+    </div>
+    <!-- /.row -->
+
 
     <!-- Pub Content -->
     <h4 class="mt-4 mb-3">Selected Publications </h4>
     <div class="row">
       <div class="col-lg-12">
         <ul>
+
+          <li>
+              <a href="https://doi.org/10.1145/3808666">Less is More: Optimizing Probe Selection Using Shared Latency Anomalies</a><br />
+              Taveesh Sharma, Andrew Chu, Paul Schmitt, Francesco Bronzino, Nicole P. Marwell, Nick Feamster<br />
+          <em>ACM International Conference on emerging Networking EXperiments and Technologies (CoNEXT)</em>. 2026.
+          </li>
+
+            <p />
+          <li>
+              <a href="https://doi.org/10.1145/3777912.3809140">Characterizing Spatial Variation in Internet Access Latency: A Multilevel Approach</a><br />
+              Jonatas Marques, Jared N. Schachner, Nicole P. Marwell, Nick Feamster<br />
+          <em>ACM Internet Measurement Conference (IMC)</em>. 2026.
+          </li>
+
+            <p />
+          <li>
+              <a href="https://doi.org/10.1145/3801489.3806890">The Impact of IP Version on Household Internet Speed: A Comparative Study</a><br />
+              Amanda Hsu, Nick Feamster, Paul Pearce, Frank Li<br />
+          <em>ACM SIGMETRICS</em>. 2026.
+          </li>
+
+            <p />
+          <li>
+              <a href="https://doi.org/10.1007/978-3-032-18268-5_8">Measuring Low Latency at Scale: A Field Study of L4S in Residential Broadband</a><br />
+              Ayoub Ben Ameur, Francesco Bronzino, Nick Feamster, Paul Schmitt<br />
+          <em>Passive and Active Measurement Conference (PAM)</em>. 2026.
+          </li>
+
+            <p />
+          <li>
+              <a href="https://doi.org/10.1145/3726854.3727275">Beyond Data Points: Regionalizing Crowdsourced Latency Measurements</a><br />
+              Taveesh Sharma, Paul Schmitt, Francesco Bronzino, Nicole P. Marwell, Nick Feamster<br />
+          <em>ACM SIGMETRICS</em>. 2025.
+          </li>
+
+            <p />
+          <li>
+              <a href="https://doi.org/10.1145/3646547.3689007">A Longitudinal Study of the Prevalence of WiFi Bottlenecks in Home Access Networks</a><br />
+              Ranya Sharma, Nick Feamster, Marc Richardson<br />
+          <em>ACM Internet Measurement Conference (IMC)</em>. 2024.
+          </li>
+
+            <p />
 
           <li>
               Inferring Streaming Video Quality from Encrypted Traffic:

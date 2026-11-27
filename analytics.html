@@ -48,6 +48,52 @@
     effective solutions for managing today’s networks.
     </p>
 
+    <h4 class="mt-4 mb-3">Efficient Model Serving for Traffic Analysis</h4>
+    <div class="row">
+        <div class="col-lg-12">
+        <p>
+        Models developed without considering the systems costs of serving them
+        in real networks often turn out to be unusable in practice. Our recent
+        work treats the entire traffic analysis pipeline, from packet capture
+        and feature extraction to model inference, as the object of
+        optimization. <a href="https://github.com/stanford-esrg/cato">CATO</a>
+        systematically optimizes both the systems costs and the predictive
+        performance of ML-based traffic analysis pipelines. <a
+            href="https://doi.org/10.1145/3768992">JITI</a> is a model serving
+        system that maintains a pool of trained models with varied feature and
+        performance requirements and adaptively selects among them as traffic
+        fluctuates.
+        </p>
+
+        <p>
+        <a href="https://github.com/noise-lab/FlowWise">FlowWise</a> is a
+        serving system for streaming, stateful flow analysis on commodity
+        CPU/GPU servers. It jointly selects how many packets to collect and
+        which models to apply to each flow, using an uncertainty-driven
+        fast-slow cascade: it issues early predictions from a one-packet model
+        and escalates only uncertain flows to slower models that wait for
+        additional packets and use richer features.
+        </p>
+      </div>
+    </div>
+    <!-- /.row -->
+
+    <h4 class="mt-4 mb-3">Large Language Models for Network Configuration</h4>
+    <div class="row">
+        <div class="col-lg-12">
+        <p>
+        Network device configurations are often hundreds or thousands of
+        lines long, with many dependencies between segments. <a
+            href="https://doi.org/10.1145/3801489.3806917">CAP</a>
+        (Context-Aware Prompting) detects network device misconfigurations
+        with large language models by dynamically retrieving the relevant
+        context for each configuration segment under inspection, rather than
+        providing an entire configuration or an arbitrary partition of it.
+        </p>
+      </div>
+    </div>
+    <!-- /.row -->
+
     <h4 class="mt-4 mb-3">Sonata: Query-Driven Network Telemetry</h4>
     <div class="row">
         <div class="col-lg-6">
@@ -123,6 +169,53 @@
     <div class="row">
       <div class="col-lg-12">
         <ul>
+          <li>
+            <a href="https://doi.org/10.1145/3815789.3827947">
+            FlowWise: Stateful Fast-Slow Model Serving for Streaming Traffic Intelligence</a><br />
+            Shinan Liu, Ted Shaowang, Gerry Wan, Jeewon Chae, Jonatas Marques, Sanjay Krishnan, Nick Feamster<br/>
+            <em>ACM Symposium on Cloud Computing (SoCC)</em>, Singapore. November 2026.
+          </li>
+          <p />
+
+          <li>
+            <a href="https://doi.org/10.1145/3801489.3806917">
+            CAP: Detecting Network Device Misconfigurations with Context-Aware Prompting of LLMs</a><br />
+            Chase Jiang, Aaron Gember-Jacobson, Nick Feamster<br/>
+            <em>ACM SIGMETRICS</em>, Ann Arbor, MI. June 2026.
+          </li>
+          <p />
+
+          <li>
+            LoFi: Low-Cost Early Application Filter Based on Cached ML Decisions<br />
+            Johann Hugon, Shinan Liu, Paul Schmitt, Nick Feamster, Francesco Bronzino<br/>
+            <em>IEEE International Conference on Network Softwarization (NetSoft)</em>, Berlin, Germany. June 2026.
+          </li>
+          <p />
+
+          <li>
+            <a href="https://doi.org/10.48550/arxiv.2410.06112">
+            SwiftQueue: Optimizing Low-Latency Applications with Swift Packet Queuing</a><br />
+            Siddhant Ray, Xi Jiang, Jack Luo, Nick Feamster, Junchen Jiang<br/>
+            <em>New Ideas in Networked Systems (NiNeS)</em>. February 2026.
+          </li>
+          <p />
+
+          <li>
+            <a href="https://doi.org/10.1145/3768992">
+            JITI: Dynamic Model Serving for Just-in-Time Traffic Inference</a><br />
+            Xi Jiang, Shinan Liu, Saloua Naama, Francesco Bronzino, Paul Schmitt, Nick Feamster<br/>
+            <em>ACM International Conference on emerging Networking EXperiments and Technologies (CoNEXT)</em>, Hong Kong. December 2025.
+          </li>
+          <p />
+
+          <li>
+            <a href="https://doi.org/10.48550/arxiv.2402.06099">
+            CATO: End-to-End Optimization of ML-Based Traffic Analysis Pipelines</a><br />
+            Gerry Wan, Shinan Liu, Francesco Bronzino, Nick Feamster, Zakir Durumeric<br/>
+            <em>USENIX NSDI</em>, Boston, MA. 2025.
+          </li>
+          <p />
+
        <li>
                 <a
                         href="http://www.cs.ucsb.edu/~arpitgupta/pdfs/sonata.pdf">Sonata: Query-Driven Network Telemetry</a><br />
@@ -166,7 +259,13 @@
     <div class="row">
     <div class="col-lg-2 col-sm-4 mb-4">
       </div>
-      <div class="col-lg-2 col-sm-4 mb-4">
+      <div class="col-lg-2 col-sm-4 mb-4 text-center">
+          <a href="https://github.com/noise-lab/FlowWise"><img class="rounded mb-4" height=80 src="./images/github.png"></a><br/>
+          <a href="https://github.com/noise-lab/FlowWise">FlowWise</a>
+      </div>
+      <div class="col-lg-2 col-sm-4 mb-4 text-center">
+          <a href="https://github.com/stanford-esrg/cato"><img class="rounded mb-4" height=80 src="./images/github.png"></a><br/>
+          <a href="https://github.com/stanford-esrg/cato">CATO</a>
       </div>
       <div class="col-lg-2 col-sm-4 mb-4 text-center">
           <a href="https://github.com/sdn-ixp"><img class="img-fluid rounded mb-4" src="./images/github.png"></a><br />
@@ -175,8 +274,6 @@
       <div class="col-lg-2 col-sm-4 mb-4 text-center">
           <a href="https://github.com/Sonata-Princeton/SONATA-DEV"><img class="rounded mb-4" height=80 src="./images/github.png"></a><br/>
           <a href="https://github.com/Sonata-Princeton/SONATA-DEV">Sonata</a>
-      </div>
-      <div class="col-lg-2 col-sm-4 mb-4">
       </div>
       <div class="col-lg-2 col-sm-4 mb-4">
       </div>
